@@ -1,0 +1,65 @@
+[
+  {
+    "source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qsl_viz_engine\\samples\\vs.hlsl",
+    "backend": "weave-shader WSHADER-OK stage=vertex entry=VSMain qsl_bytes=308 qis_bytes=81 ms=0.7",
+    "artifacts": {
+      "id": "shader_vs",
+      "title": "HLSL vertex VSMain",
+      "ops": 1,
+      "results": [
+        "rtl_cycles=10",
+        "rtl_halted=1",
+        "insts=5"
+      ],
+      "svg": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qsl_viz_engine\\out\\shader_vs\\circuit.svg"
+    },
+    "status": "OK"
+  },
+  {
+    "source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\os_kernel_b.qs",
+    "backend": "qslc",
+    "artifacts": {
+      "id": "qs_os_kernel",
+      "title": "QSL os_kernel_b.qs",
+      "ops": 10,
+      "results": [
+        "rtl_cycles=15",
+        "rtl_halted=1",
+        "insts=10"
+      ],
+      "svg": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qsl_viz_engine\\out\\qs_os_kernel\\circuit.svg"
+    },
+    "status": "OK"
+  },
+  {
+    "source": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\os_kernel_b.qis2",
+    "backend": "qis2 loader",
+    "artifacts": {
+      "id": "qis_os_kernel",
+      "title": "QIS2 os_kernel_b.qis2",
+      "ops": 10,
+      "results": [
+        "rtl_cycles=15",
+        "rtl_halted=1",
+        "insts=10"
+      ],
+      "svg": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qsl_viz_engine\\out\\qis_os_kernel\\circuit.svg"
+    },
+    "status": "OK"
+  },
+  {
+    "source": "builtin:wave",
+    "backend": "builtin:wave",
+    "artifacts": {
+      "id": "builtin_wave",
+      "title": "builtin wave (10 ops)",
+      "ops": 10,
+      "results": [
+        "rtl_cycles=15",
+        "rtl_halted=1"
+      ],
+      "svg": "C:\\Users\\lenovo\\WorkBuddy\\Claw\\brain\\WeaveSummer\\qsl_viz_engine\\out\\builtin_wave\\circuit.svg"
+    },
+    "status": "OK"
+  }
+]

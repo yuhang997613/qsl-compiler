@@ -1,0 +1,998 @@
+{
+  "paper": "P0-18 WaveField NoC",
+  "target": "HPCA 2027",
+  "config": {
+    "topology": "mesh",
+    "mesh_dim": 16,
+    "num_nodes": 256,
+    "ports_per_router": 5,
+    "virtual_channels": 2,
+    "buffer_depth_flits": 4,
+    "packet_flits": 3,
+    "tree_k": 3,
+    "warmup_cycles": 800,
+    "measure_cycles": 3000,
+    "injection_rates": [
+      0.01,
+      0.02,
+      0.04,
+      0.06,
+      0.08,
+      0.1,
+      0.12,
+      0.14,
+      0.16,
+      0.18,
+      0.2,
+      0.22,
+      0.25,
+      0.28,
+      0.32,
+      0.36,
+      0.4
+    ],
+    "seed": 42,
+    "max_age_cycles": 400
+  },
+  "results": {
+    "uniform": {
+      "XY": [
+        {
+          "injection_rate": 0.01,
+          "avg_latency_cycles": 15.447,
+          "throughput": 0.03048,
+          "drop_rate": 0.0,
+          "injected_packets": 7806,
+          "delivered_flits": 23409,
+          "dropped_flits": 0
+        },
+        {
+          "injection_rate": 0.02,
+          "avg_latency_cycles": 16.856,
+          "throughput": 0.0605,
+          "drop_rate": 0.0,
+          "injected_packets": 15501,
+          "delivered_flits": 46465,
+          "dropped_flits": 0
+        },
+        {
+          "injection_rate": 0.04,
+          "avg_latency_cycles": 201.562,
+          "throughput": 0.07007,
+          "drop_rate": 0.40725,
+          "injected_packets": 30668,
+          "delivered_flits": 53813,
+          "dropped_flits": 36973
+        },
+        {
+          "injection_rate": 0.06,
+          "avg_latency_cycles": 269.507,
+          "throughput": 0.08529,
+          "drop_rate": 0.53109,
+          "injected_packets": 46527,
+          "delivered_flits": 65506,
+          "dropped_flits": 74192
+        },
+        {
+          "injection_rate": 0.08,
+          "avg_latency_cycles": 304.595,
+          "throughput": 0.09983,
+          "drop_rate": 0.58597,
+          "injected_packets": 61911,
+          "delivered_flits": 76669,
+          "dropped_flits": 108507
+        },
+        {
+          "injection_rate": 0.1,
+          "avg_latency_cycles": 325.65,
+          "throughput": 0.10973,
+          "drop_rate": 0.63489,
+          "injected_packets": 76984,
+          "delivered_flits": 84275,
+          "dropped_flits": 146543
+        },
+        {
+          "injection_rate": 0.12,
+          "avg_latency_cycles": 342.843,
+          "throughput": 0.11922,
+          "drop_rate": 0.66869,
+          "injected_packets": 92106,
+          "delivered_flits": 91560,
+          "dropped_flits": 184797
+        },
+        {
+          "injection_rate": 0.14,
+          "avg_latency_cycles": 355.387,
+          "throughput": 0.12574,
+          "drop_rate": 0.70075,
+          "injected_packets": 107324,
+          "delivered_flits": 96571,
+          "dropped_flits": 226136
+        },
+        {
+          "injection_rate": 0.16,
+          "avg_latency_cycles": 364.937,
+          "throughput": 0.1292,
+          "drop_rate": 0.73032,
+          "injected_packets": 122491,
+          "delivered_flits": 99228,
+          "dropped_flits": 268715
+        },
+        {
+          "injection_rate": 0.18,
+          "avg_latency_cycles": 374.445,
+          "throughput": 0.1311,
+          "drop_rate": 0.75772,
+          "injected_packets": 138603,
+          "delivered_flits": 100685,
+          "dropped_flits": 314883
+        },
+        {
+          "injection_rate": 0.2,
+          "avg_latency_cycles": 378.218,
+          "throughput": 0.12951,
+          "drop_rate": 0.78325,
+          "injected_packets": 152935,
+          "delivered_flits": 99465,
+          "dropped_flits": 359420
+        },
+        {
+          "injection_rate": 0.22,
+          "avg_latency_cycles": 384.827,
+          "throughput": 0.12805,
+          "drop_rate": 0.80559,
+          "injected_packets": 168502,
+          "delivered_flits": 98340,
+          "dropped_flits": 407510
+        },
+        {
+          "injection_rate": 0.25,
+          "avg_latency_cycles": 388.929,
+          "throughput": 0.11906,
+          "drop_rate": 0.84122,
+          "injected_packets": 191625,
+          "delivered_flits": 91439,
+          "dropped_flits": 484453
+        },
+        {
+          "injection_rate": 0.28,
+          "avg_latency_cycles": 391.937,
+          "throughput": 0.10497,
+          "drop_rate": 0.87514,
+          "injected_packets": 214855,
+          "delivered_flits": 80619,
+          "dropped_flits": 565050
+        },
+        {
+          "injection_rate": 0.32,
+          "avg_latency_cycles": 391.276,
+          "throughput": 0.08005,
+          "drop_rate": 0.9163,
+          "injected_packets": 244815,
+          "delivered_flits": 61477,
+          "dropped_flits": 672985
+        },
+        {
+          "injection_rate": 0.36,
+          "avg_latency_cycles": 393.91,
+          "throughput": 0.0052,
+          "drop_rate": 0.9948,
+          "injected_packets": 276129,
+          "delivered_flits": 3993,
+          "dropped_flits": 764109
+        },
+        {
+          "injection_rate": 0.4,
+          "avg_latency_cycles": null,
+          "throughput": 0.0,
+          "drop_rate": 1.0,
+          "injected_packets": 307272,
+          "delivered_flits": 0,
+          "dropped_flits": 768000
+        }
+      ],
+      "adaptive": [
+        {
+          "injection_rate": 0.01,
+          "avg_latency_cycles": 15.354,
+          "throughput": 0.03048,
+          "drop_rate": 0.0,
+          "injected_packets": 7806,
+          "delivered_flits": 23407,
+          "dropped_flits": 0
+        },
+        {
+          "injection_rate": 0.02,
+          "avg_latency_cycles": 16.645,
+          "throughput": 0.06051,
+          "drop_rate": 0.0,
+          "injected_packets": 15501,
+          "delivered_flits": 46472,
+          "dropped_flits": 0
+        },
+        {
+          "injection_rate": 0.04,
+          "avg_latency_cycles": 216.135,
+          "throughput": 0.03748,
+          "drop_rate": 0.69063,
+          "injected_packets": 30668,
+          "delivered_flits": 28783,
+          "dropped_flits": 64254
+        },
+        {
+          "injection_rate": 0.06,
+          "avg_latency_cycles": 255.704,
+          "throughput": 0.04391,
+          "drop_rate": 0.75883,
+          "injected_packets": 46527,
+          "delivered_flits": 33723,
+          "dropped_flits": 106106
+        },
+        {
+          "injection_rate": 0.08,
+          "avg_latency_cycles": 278.42,
+          "throughput": 0.05361,
+          "drop_rate": 0.77797,
+          "injected_packets": 61911,
+          "delivered_flits": 41170,
+          "dropped_flits": 144255
+        },
+        {
+          "injection_rate": 0.1,
+          "avg_latency_cycles": 297.91,
+          "throughput": 0.05976,
+          "drop_rate": 0.8017,
+          "injected_packets": 76984,
+          "delivered_flits": 45893,
+          "dropped_flits": 185534
+        },
+        {
+          "injection_rate": 0.12,
+          "avg_latency_cycles": 311.704,
+          "throughput": 0.06625,
+          "drop_rate": 0.81658,
+          "injected_packets": 92106,
+          "delivered_flits": 50882,
+          "dropped_flits": 226525
+        },
+        {
+          "injection_rate": 0.14,
+          "avg_latency_cycles": 322.206,
+          "throughput": 0.07274,
+          "drop_rate": 0.82733,
+          "injected_packets": 107324,
+          "delivered_flits": 55863,
+          "dropped_flits": 267665
+        },
+        {
+          "injection_rate": 0.16,
+          "avg_latency_cycles": 332.48,
+          "throughput": 0.07488,
+          "drop_rate": 0.84388,
+          "injected_packets": 122491,
+          "delivered_flits": 57510,
+          "dropped_flits": 310868
+        },
+        {
+          "injection_rate": 0.18,
+          "avg_latency_cycles": 344.129,
+          "throughput": 0.07764,
+          "drop_rate": 0.85629,
+          "injected_packets": 138603,
+          "delivered_flits": 59631,
+          "dropped_flits": 355301
+        },
+        {
+          "injection_rate": 0.2,
+          "avg_latency_cycles": 351.6,
+          "throughput": 0.07945,
+          "drop_rate": 0.86709,
+          "injected_packets": 152935,
+          "delivered_flits": 61018,
+          "dropped_flits": 398071
+        },
+        {
+          "injection_rate": 0.22,
+          "avg_latency_cycles": 361.336,
+          "throughput": 0.08126,
+          "drop_rate": 0.87663,
+          "injected_packets": 168502,
+          "delivered_flits": 62410,
+          "dropped_flits": 443483
+        },
+        {
+          "injection_rate": 0.25,
+          "avg_latency_cycles": 367.444,
+          "throughput": 0.08019,
+          "drop_rate": 0.89297,
+          "injected_packets": 191625,
+          "delivered_flits": 61584,
+          "dropped_flits": 513808
+        },
+        {
+          "injection_rate": 0.28,
+          "avg_latency_cycles": 369.329,
+          "throughput": 0.07936,
+          "drop_rate": 0.90562,
+          "injected_packets": 214855,
+          "delivered_flits": 60951,
+          "dropped_flits": 584845
+        },
+        {
+          "injection_rate": 0.32,
+          "avg_latency_cycles": 344.136,
+          "throughput": 0.07935,
+          "drop_rate": 0.91701,
+          "injected_packets": 244815,
+          "delivered_flits": 60939,
+          "dropped_flits": 673344
+        },
+        {
+          "injection_rate": 0.36,
+          "avg_latency_cycles": 260.686,
+          "throughput": 0.01773,
+          "drop_rate": 0.98227,
+          "injected_packets": 276129,
+          "delivered_flits": 13619,
+          "dropped_flits": 754472
+        },
+        {
+          "injection_rate": 0.4,
+          "avg_latency_cycles": 381.402,
+          "throughput": 0.00035,
+          "drop_rate": 0.99965,
+          "injected_packets": 307272,
+          "delivered_flits": 272,
+          "dropped_flits": 767749
+        }
+      ]
+    },
+    "transpose": {
+      "XY": [
+        {
+          "injection_rate": 0.01,
+          "avg_latency_cycles": 21.361,
+          "throughput": 0.03004,
+          "drop_rate": 0.0,
+          "injected_packets": 7683,
+          "delivered_flits": 23072,
+          "dropped_flits": 0
+        },
+        {
+          "injection_rate": 0.02,
+          "avg_latency_cycles": 117.484,
+          "throughput": 0.03834,
+          "drop_rate": 0.33458,
+          "injected_packets": 15309,
+          "delivered_flits": 29444,
+          "dropped_flits": 14805
+        },
+        {
+          "injection_rate": 0.04,
+          "avg_latency_cycles": 264.361,
+          "throughput": 0.03192,
+          "drop_rate": 0.7358,
+          "injected_packets": 30856,
+          "delivered_flits": 24512,
+          "dropped_flits": 68267
+        },
+        {
+          "injection_rate": 0.06,
+          "avg_latency_cycles": 306.773,
+          "throughput": 0.03615,
+          "drop_rate": 0.80046,
+          "injected_packets": 46192,
+          "delivered_flits": 27763,
+          "dropped_flits": 111371
+        },
+        {
+          "injection_rate": 0.08,
+          "avg_latency_cycles": 335.139,
+          "throughput": 0.03398,
+          "drop_rate": 0.85807,
+          "injected_packets": 61144,
+          "delivered_flits": 26098,
+          "dropped_flits": 157778
+        },
+        {
+          "injection_rate": 0.1,
+          "avg_latency_cycles": 347.052,
+          "throughput": 0.03205,
+          "drop_rate": 0.89317,
+          "injected_packets": 76813,
+          "delivered_flits": 24611,
+          "dropped_flits": 205772
+        },
+        {
+          "injection_rate": 0.12,
+          "avg_latency_cycles": 364.335,
+          "throughput": 0.03028,
+          "drop_rate": 0.91581,
+          "injected_packets": 91999,
+          "delivered_flits": 23258,
+          "dropped_flits": 253001
+        },
+        {
+          "injection_rate": 0.14,
+          "avg_latency_cycles": 373.383,
+          "throughput": 0.02807,
+          "drop_rate": 0.9331,
+          "injected_packets": 107448,
+          "delivered_flits": 21557,
+          "dropped_flits": 300656
+        },
+        {
+          "injection_rate": 0.16,
+          "avg_latency_cycles": 383.565,
+          "throughput": 0.02591,
+          "drop_rate": 0.94624,
+          "injected_packets": 123384,
+          "delivered_flits": 19901,
+          "dropped_flits": 350287
+        },
+        {
+          "injection_rate": 0.18,
+          "avg_latency_cycles": 385.962,
+          "throughput": 0.02463,
+          "drop_rate": 0.95439,
+          "injected_packets": 138252,
+          "delivered_flits": 18912,
+          "dropped_flits": 395769
+        },
+        {
+          "injection_rate": 0.2,
+          "avg_latency_cycles": 390.437,
+          "throughput": 0.02295,
+          "drop_rate": 0.96177,
+          "injected_packets": 153583,
+          "delivered_flits": 17627,
+          "dropped_flits": 443485
+        },
+        {
+          "injection_rate": 0.22,
+          "avg_latency_cycles": 392.048,
+          "throughput": 0.02082,
+          "drop_rate": 0.96848,
+          "injected_packets": 169046,
+          "delivered_flits": 15991,
+          "dropped_flits": 491364
+        },
+        {
+          "injection_rate": 0.25,
+          "avg_latency_cycles": 393.923,
+          "throughput": 0.01893,
+          "drop_rate": 0.97476,
+          "injected_packets": 191856,
+          "delivered_flits": 14538,
+          "dropped_flits": 561344
+        },
+        {
+          "injection_rate": 0.28,
+          "avg_latency_cycles": 395.684,
+          "throughput": 0.01665,
+          "drop_rate": 0.9802,
+          "injected_packets": 215118,
+          "delivered_flits": 12790,
+          "dropped_flits": 633213
+        },
+        {
+          "injection_rate": 0.32,
+          "avg_latency_cycles": 395.774,
+          "throughput": 0.01622,
+          "drop_rate": 0.98308,
+          "injected_packets": 245819,
+          "delivered_flits": 12460,
+          "dropped_flits": 724091
+        },
+        {
+          "injection_rate": 0.36,
+          "avg_latency_cycles": 388.497,
+          "throughput": 0.00307,
+          "drop_rate": 0.99693,
+          "injected_packets": 276462,
+          "delivered_flits": 2359,
+          "dropped_flits": 765679
+        },
+        {
+          "injection_rate": 0.4,
+          "avg_latency_cycles": null,
+          "throughput": 0.0,
+          "drop_rate": 1.0,
+          "injected_packets": 306583,
+          "delivered_flits": 0,
+          "dropped_flits": 768000
+        }
+      ],
+      "adaptive": [
+        {
+          "injection_rate": 0.01,
+          "avg_latency_cycles": 21.304,
+          "throughput": 0.03004,
+          "drop_rate": 0.0,
+          "injected_packets": 7683,
+          "delivered_flits": 23072,
+          "dropped_flits": 0
+        },
+        {
+          "injection_rate": 0.02,
+          "avg_latency_cycles": 212.958,
+          "throughput": 0.00995,
+          "drop_rate": 0.8271,
+          "injected_packets": 15309,
+          "delivered_flits": 7642,
+          "dropped_flits": 36558
+        },
+        {
+          "injection_rate": 0.04,
+          "avg_latency_cycles": 263.574,
+          "throughput": 0.00857,
+          "drop_rate": 0.92891,
+          "injected_packets": 30856,
+          "delivered_flits": 6578,
+          "dropped_flits": 85953
+        },
+        {
+          "injection_rate": 0.06,
+          "avg_latency_cycles": 309.111,
+          "throughput": 0.01008,
+          "drop_rate": 0.94421,
+          "injected_packets": 46192,
+          "delivered_flits": 7742,
+          "dropped_flits": 131037
+        },
+        {
+          "injection_rate": 0.08,
+          "avg_latency_cycles": 334.276,
+          "throughput": 0.01155,
+          "drop_rate": 0.95179,
+          "injected_packets": 61144,
+          "delivered_flits": 8867,
+          "dropped_flits": 175054
+        },
+        {
+          "injection_rate": 0.1,
+          "avg_latency_cycles": 340.765,
+          "throughput": 0.01239,
+          "drop_rate": 0.95868,
+          "injected_packets": 76813,
+          "delivered_flits": 9517,
+          "dropped_flits": 220833
+        },
+        {
+          "injection_rate": 0.12,
+          "avg_latency_cycles": 348.141,
+          "throughput": 0.01256,
+          "drop_rate": 0.96509,
+          "injected_packets": 91999,
+          "delivered_flits": 9648,
+          "dropped_flits": 266751
+        },
+        {
+          "injection_rate": 0.14,
+          "avg_latency_cycles": 355.227,
+          "throughput": 0.01249,
+          "drop_rate": 0.97029,
+          "injected_packets": 107448,
+          "delivered_flits": 9596,
+          "dropped_flits": 313375
+        },
+        {
+          "injection_rate": 0.16,
+          "avg_latency_cycles": 352.627,
+          "throughput": 0.01252,
+          "drop_rate": 0.97405,
+          "injected_packets": 123384,
+          "delivered_flits": 9616,
+          "dropped_flits": 360946
+        },
+        {
+          "injection_rate": 0.18,
+          "avg_latency_cycles": 354.996,
+          "throughput": 0.01251,
+          "drop_rate": 0.97684,
+          "injected_packets": 138252,
+          "delivered_flits": 9606,
+          "dropped_flits": 405078
+        },
+        {
+          "injection_rate": 0.2,
+          "avg_latency_cycles": 353.578,
+          "throughput": 0.01232,
+          "drop_rate": 0.97948,
+          "injected_packets": 153583,
+          "delivered_flits": 9464,
+          "dropped_flits": 451659
+        },
+        {
+          "injection_rate": 0.22,
+          "avg_latency_cycles": 343.695,
+          "throughput": 0.01192,
+          "drop_rate": 0.98196,
+          "injected_packets": 169046,
+          "delivered_flits": 9157,
+          "dropped_flits": 498392
+        },
+        {
+          "injection_rate": 0.25,
+          "avg_latency_cycles": 328.801,
+          "throughput": 0.01219,
+          "drop_rate": 0.98374,
+          "injected_packets": 191856,
+          "delivered_flits": 9364,
+          "dropped_flits": 566363
+        },
+        {
+          "injection_rate": 0.28,
+          "avg_latency_cycles": 297.013,
+          "throughput": 0.01428,
+          "drop_rate": 0.98302,
+          "injected_packets": 215118,
+          "delivered_flits": 10970,
+          "dropped_flits": 634912
+        },
+        {
+          "injection_rate": 0.32,
+          "avg_latency_cycles": 253.368,
+          "throughput": 0.0202,
+          "drop_rate": 0.97892,
+          "injected_packets": 245819,
+          "delivered_flits": 15513,
+          "dropped_flits": 720525
+        },
+        {
+          "injection_rate": 0.36,
+          "avg_latency_cycles": 317.045,
+          "throughput": 0.01299,
+          "drop_rate": 0.98701,
+          "injected_packets": 276462,
+          "delivered_flits": 9974,
+          "dropped_flits": 757880
+        },
+        {
+          "injection_rate": 0.4,
+          "avg_latency_cycles": null,
+          "throughput": 0.0,
+          "drop_rate": 1.0,
+          "injected_packets": 306583,
+          "delivered_flits": 0,
+          "dropped_flits": 768000
+        }
+      ]
+    },
+    "hotspot": {
+      "XY": [
+        {
+          "injection_rate": 0.01,
+          "avg_latency_cycles": 56.95,
+          "throughput": 0.02559,
+          "drop_rate": 0.15509,
+          "injected_packets": 7839,
+          "delivered_flits": 19651,
+          "dropped_flits": 3607
+        },
+        {
+          "injection_rate": 0.02,
+          "avg_latency_cycles": 164.743,
+          "throughput": 0.03137,
+          "drop_rate": 0.47634,
+          "injected_packets": 15229,
+          "delivered_flits": 24089,
+          "dropped_flits": 21912
+        },
+        {
+          "injection_rate": 0.04,
+          "avg_latency_cycles": 236.05,
+          "throughput": 0.04012,
+          "drop_rate": 0.6659,
+          "injected_packets": 30596,
+          "delivered_flits": 30813,
+          "dropped_flits": 61415
+        },
+        {
+          "injection_rate": 0.06,
+          "avg_latency_cycles": 281.468,
+          "throughput": 0.0526,
+          "drop_rate": 0.70937,
+          "injected_packets": 46252,
+          "delivered_flits": 40394,
+          "dropped_flits": 98596
+        },
+        {
+          "injection_rate": 0.08,
+          "avg_latency_cycles": 307.993,
+          "throughput": 0.0613,
+          "drop_rate": 0.74629,
+          "injected_packets": 61773,
+          "delivered_flits": 47078,
+          "dropped_flits": 138479
+        },
+        {
+          "injection_rate": 0.1,
+          "avg_latency_cycles": 327.455,
+          "throughput": 0.06762,
+          "drop_rate": 0.77476,
+          "injected_packets": 76917,
+          "delivered_flits": 51935,
+          "dropped_flits": 178641
+        },
+        {
+          "injection_rate": 0.12,
+          "avg_latency_cycles": 345.618,
+          "throughput": 0.07393,
+          "drop_rate": 0.79458,
+          "injected_packets": 91979,
+          "delivered_flits": 56781,
+          "dropped_flits": 219636
+        },
+        {
+          "injection_rate": 0.14,
+          "avg_latency_cycles": 354.264,
+          "throughput": 0.0783,
+          "drop_rate": 0.81375,
+          "injected_packets": 107709,
+          "delivered_flits": 60137,
+          "dropped_flits": 262752
+        },
+        {
+          "injection_rate": 0.16,
+          "avg_latency_cycles": 363.649,
+          "throughput": 0.07985,
+          "drop_rate": 0.83272,
+          "injected_packets": 122206,
+          "delivered_flits": 61326,
+          "dropped_flits": 305285
+        },
+        {
+          "injection_rate": 0.18,
+          "avg_latency_cycles": 370.146,
+          "throughput": 0.08121,
+          "drop_rate": 0.84964,
+          "injected_packets": 138075,
+          "delivered_flits": 62372,
+          "dropped_flits": 352454
+        },
+        {
+          "injection_rate": 0.2,
+          "avg_latency_cycles": 373.589,
+          "throughput": 0.07925,
+          "drop_rate": 0.86798,
+          "injected_packets": 153575,
+          "delivered_flits": 60864,
+          "dropped_flits": 400174
+        },
+        {
+          "injection_rate": 0.22,
+          "avg_latency_cycles": 375.933,
+          "throughput": 0.07732,
+          "drop_rate": 0.88244,
+          "injected_packets": 168296,
+          "delivered_flits": 59383,
+          "dropped_flits": 445744
+        },
+        {
+          "injection_rate": 0.25,
+          "avg_latency_cycles": 378.67,
+          "throughput": 0.07322,
+          "drop_rate": 0.90204,
+          "injected_packets": 191057,
+          "delivered_flits": 56233,
+          "dropped_flits": 517815
+        },
+        {
+          "injection_rate": 0.28,
+          "avg_latency_cycles": 376.273,
+          "throughput": 0.06734,
+          "drop_rate": 0.91985,
+          "injected_packets": 214722,
+          "delivered_flits": 51717,
+          "dropped_flits": 593542
+        },
+        {
+          "injection_rate": 0.32,
+          "avg_latency_cycles": 349.971,
+          "throughput": 0.05563,
+          "drop_rate": 0.94181,
+          "injected_packets": 245587,
+          "delivered_flits": 42722,
+          "dropped_flits": 691422
+        },
+        {
+          "injection_rate": 0.36,
+          "avg_latency_cycles": 259.246,
+          "throughput": 0.01861,
+          "drop_rate": 0.98139,
+          "injected_packets": 276359,
+          "delivered_flits": 14291,
+          "dropped_flits": 753552
+        },
+        {
+          "injection_rate": 0.4,
+          "avg_latency_cycles": 257.533,
+          "throughput": 0.01299,
+          "drop_rate": 0.98701,
+          "injected_packets": 306895,
+          "delivered_flits": 9974,
+          "dropped_flits": 758000
+        }
+      ],
+      "adaptive": [
+        {
+          "injection_rate": 0.01,
+          "avg_latency_cycles": 50.774,
+          "throughput": 0.02773,
+          "drop_rate": 0.09038,
+          "injected_packets": 7839,
+          "delivered_flits": 21297,
+          "dropped_flits": 2116
+        },
+        {
+          "injection_rate": 0.02,
+          "avg_latency_cycles": 128.275,
+          "throughput": 0.04226,
+          "drop_rate": 0.29154,
+          "injected_packets": 15229,
+          "delivered_flits": 32456,
+          "dropped_flits": 13356
+        },
+        {
+          "injection_rate": 0.04,
+          "avg_latency_cycles": 220.126,
+          "throughput": 0.03097,
+          "drop_rate": 0.74269,
+          "injected_packets": 30596,
+          "delivered_flits": 23788,
+          "dropped_flits": 68660
+        },
+        {
+          "injection_rate": 0.06,
+          "avg_latency_cycles": 258.903,
+          "throughput": 0.03357,
+          "drop_rate": 0.81488,
+          "injected_packets": 46252,
+          "delivered_flits": 25785,
+          "dropped_flits": 113504
+        },
+        {
+          "injection_rate": 0.08,
+          "avg_latency_cycles": 284.059,
+          "throughput": 0.03856,
+          "drop_rate": 0.84006,
+          "injected_packets": 61773,
+          "delivered_flits": 29617,
+          "dropped_flits": 155559
+        },
+        {
+          "injection_rate": 0.1,
+          "avg_latency_cycles": 302.844,
+          "throughput": 0.04159,
+          "drop_rate": 0.86169,
+          "injected_packets": 76917,
+          "delivered_flits": 31941,
+          "dropped_flits": 198998
+        },
+        {
+          "injection_rate": 0.12,
+          "avg_latency_cycles": 319.703,
+          "throughput": 0.04428,
+          "drop_rate": 0.87688,
+          "injected_packets": 91979,
+          "delivered_flits": 34005,
+          "dropped_flits": 242179
+        },
+        {
+          "injection_rate": 0.14,
+          "avg_latency_cycles": 329.871,
+          "throughput": 0.04719,
+          "drop_rate": 0.88771,
+          "injected_packets": 107709,
+          "delivered_flits": 36241,
+          "dropped_flits": 286508
+        },
+        {
+          "injection_rate": 0.16,
+          "avg_latency_cycles": 340.489,
+          "throughput": 0.04823,
+          "drop_rate": 0.89886,
+          "injected_packets": 122206,
+          "delivered_flits": 37039,
+          "dropped_flits": 329169
+        },
+        {
+          "injection_rate": 0.18,
+          "avg_latency_cycles": 352.075,
+          "throughput": 0.04994,
+          "drop_rate": 0.90758,
+          "injected_packets": 138075,
+          "delivered_flits": 38351,
+          "dropped_flits": 376593
+        },
+        {
+          "injection_rate": 0.2,
+          "avg_latency_cycles": 359.682,
+          "throughput": 0.05031,
+          "drop_rate": 0.91616,
+          "injected_packets": 153575,
+          "delivered_flits": 38635,
+          "dropped_flits": 422207
+        },
+        {
+          "injection_rate": 0.22,
+          "avg_latency_cycles": 364.767,
+          "throughput": 0.04983,
+          "drop_rate": 0.92428,
+          "injected_packets": 168296,
+          "delivered_flits": 38267,
+          "dropped_flits": 467091
+        },
+        {
+          "injection_rate": 0.25,
+          "avg_latency_cycles": 370.813,
+          "throughput": 0.05046,
+          "drop_rate": 0.93251,
+          "injected_packets": 191057,
+          "delivered_flits": 38751,
+          "dropped_flits": 535386
+        },
+        {
+          "injection_rate": 0.28,
+          "avg_latency_cycles": 368.81,
+          "throughput": 0.05222,
+          "drop_rate": 0.93785,
+          "injected_packets": 214722,
+          "delivered_flits": 40106,
+          "dropped_flits": 605221
+        },
+        {
+          "injection_rate": 0.32,
+          "avg_latency_cycles": 332.764,
+          "throughput": 0.05703,
+          "drop_rate": 0.94032,
+          "injected_packets": 245587,
+          "delivered_flits": 43799,
+          "dropped_flits": 690141
+        },
+        {
+          "injection_rate": 0.36,
+          "avg_latency_cycles": 178.67,
+          "throughput": 0.01985,
+          "drop_rate": 0.98014,
+          "injected_packets": 276359,
+          "delivered_flits": 15247,
+          "dropped_flits": 752290
+        },
+        {
+          "injection_rate": 0.4,
+          "avg_latency_cycles": 226.888,
+          "throughput": 0.01489,
+          "drop_rate": 0.9851,
+          "injected_packets": 306895,
+          "delivered_flits": 11439,
+          "dropped_flits": 756428
+        }
+      ]
+    }
+  },
+  "summary": {
+    "mesh/uniform/XY_saturation": 0.04,
+    "mesh/uniform/XY_baseline_latency": 15.447,
+    "mesh/uniform/XY_mid_load_latency": 364.937,
+    "mesh/uniform/adaptive_saturation": 0.04,
+    "mesh/uniform/adaptive_baseline_latency": 15.354,
+    "mesh/uniform/adaptive_mid_load_latency": 332.48,
+    "mesh/transpose/XY_saturation": 0.02,
+    "mesh/transpose/XY_baseline_latency": 21.361,
+    "mesh/transpose/XY_mid_load_latency": 383.565,
+    "mesh/transpose/adaptive_saturation": 0.02,
+    "mesh/transpose/adaptive_baseline_latency": 21.304,
+    "mesh/transpose/adaptive_mid_load_latency": 352.627,
+    "mesh/hotspot/XY_saturation": 0.04,
+    "mesh/hotspot/XY_baseline_latency": 56.95,
+    "mesh/hotspot/XY_mid_load_latency": 363.649,
+    "mesh/hotspot/adaptive_saturation": 0.04,
+    "mesh/hotspot/adaptive_baseline_latency": 50.774,
+    "mesh/hotspot/adaptive_mid_load_latency": 340.489,
+    "mesh/uniform/adaptive_vs_XY_latency_improvement_pct@mid": 8.9,
+    "mesh/transpose/adaptive_vs_XY_latency_improvement_pct@mid": 8.1,
+    "mesh/hotspot/adaptive_vs_XY_latency_improvement_pct@mid": 6.4
+  }
+}

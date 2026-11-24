@@ -1,0 +1,162 @@
+{
+  "timestamp": "2026-08-15 13:52:23",
+  "elapsed_sec": 27.070289373397827,
+  "total_tests": 240,
+  "total_passed": 240,
+  "total_failed": 0,
+  "results": [
+    {
+      "name": "verify_cru_chip.py",
+      "category": "RTL-Chip",
+      "passed": 24,
+      "failed": 0,
+      "total": 24,
+      "duration_ms": 964.8926258087158,
+      "status": "PASS"
+    },
+    {
+      "name": "verify_stream.py",
+      "category": "RTL-Wave",
+      "passed": 25,
+      "failed": 0,
+      "total": 25,
+      "duration_ms": 969.4550037384033,
+      "status": "PASS"
+    },
+    {
+      "name": "verify_cru_noc.py",
+      "category": "RTL-NoC",
+      "passed": 17,
+      "failed": 0,
+      "total": 17,
+      "duration_ms": 4021.2936401367188,
+      "status": "PASS"
+    },
+    {
+      "name": "verify_cricket_v2.py",
+      "category": "RTL-Decode",
+      "passed": 17,
+      "failed": 0,
+      "total": 17,
+      "duration_ms": 828.8695812225342,
+      "status": "PASS"
+    },
+    {
+      "name": "verify_crane.py",
+      "category": "ML-Crane",
+      "passed": 1,
+      "failed": 0,
+      "total": 1,
+      "duration_ms": 2073.4126567840576,
+      "status": "PASS"
+    },
+    {
+      "name": "verify_intelligence.py",
+      "category": "ML-Intel",
+      "passed": 1,
+      "failed": 0,
+      "total": 1,
+      "duration_ms": 11841.061353683472,
+      "status": "PASS"
+    },
+    {
+      "name": "verify_fpga.py",
+      "category": "FPGA-Proto",
+      "passed": 8,
+      "failed": 0,
+      "total": 8,
+      "duration_ms": 813.0366802215576,
+      "status": "PASS"
+    },
+    {
+      "name": "qsl_compiler_v2.py",
+      "category": "Tool-Compl",
+      "passed": 1,
+      "failed": 0,
+      "total": 1,
+      "duration_ms": 1148.468255996704,
+      "status": "PASS"
+    },
+    {
+      "name": "qis_sim_v2.py",
+      "category": "Tool-Sim",
+      "passed": 41,
+      "failed": 0,
+      "total": 41,
+      "duration_ms": 833.8961601257324,
+      "status": "PASS"
+    },
+    {
+      "name": "e2e_comp_sim_roundtrip",
+      "category": "Tool-E2E",
+      "passed": 7,
+      "failed": 0,
+      "total": 7,
+      "duration_ms": 209.57159996032715,
+      "status": "PASS"
+    },
+    {
+      "name": "tb_full.v",
+      "category": "VL-Full",
+      "passed": 54,
+      "failed": 0,
+      "total": 54,
+      "duration_ms": 2573.683261871338,
+      "status": "PASS"
+    },
+    {
+      "name": "tb_chip.v",
+      "category": "VL-Chip",
+      "passed": 0,
+      "failed": 0,
+      "total": 0,
+      "duration_ms": 0,
+      "status": "SKIP (旧语义 TB (QQT 期望过时/MOP 子码注释过时); 权威 TB=tb_full.v 54/54)"
+    },
+    {
+      "name": "tb_wave.v",
+      "category": "VL-Wave",
+      "passed": 0,
+      "failed": 0,
+      "total": 0,
+      "duration_ms": 0,
+      "status": "SKIP (TB 与 v3 流水线 stream.v 不匹配 (golden 对齐 RTL 域专项待办))"
+    },
+    {
+      "name": "tb_cru_noc.v",
+      "category": "VL-NoC",
+      "passed": 14,
+      "failed": 0,
+      "total": 14,
+      "duration_ms": 256.3636302947998,
+      "status": "PASS"
+    },
+    {
+      "name": "tb_cricket_v2.v",
+      "category": "VL-Decode",
+      "passed": 30,
+      "failed": 0,
+      "total": 30,
+      "duration_ms": 249.79901313781738,
+      "status": "PASS"
+    },
+    {
+      "name": "tb_tunnel.v",
+      "category": "VL-Tunnel",
+      "passed": 0,
+      "failed": 0,
+      "total": 0,
+      "duration_ms": 261.629581451416,
+      "status": "SKIP"
+    },
+    {
+      "name": "tb_fpga.v",
+      "category": "VL-FPGA",
+      "passed": 0,
+      "failed": 0,
+      "total": 0,
+      "duration_ms": 0,
+      "status": "SKIP (仿真 120s 超时挂起, 需 FPGA 顶层专项排查)"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+title HLSL vertex VSMain
+qubits 2
+result rtl_cycles=10
+result rtl_halted=1
+result insts=5
+op BARRIER 0 0 -1 0 sys

@@ -1,0 +1,61 @@
+{
+ "layer": "weave_summer_os.neuro.loto",
+ "date": "2026-09-07",
+ "title": "command intent domain (CMD1, self-trained) holdout eval",
+ "ckpt": "CMD2",
+ "n": 200,
+ "ok": 133,
+ "acc": 0.665,
+ "per_tool": {
+  "td_snap": {
+   "n": 20,
+   "ok": 1,
+   "acc": 0.05
+  },
+  "td_fs_list": {
+   "n": 20,
+   "ok": 11,
+   "acc": 0.55
+  },
+  "td_qsl_run": {
+   "n": 20,
+   "ok": 20,
+   "acc": 1.0
+  },
+  "td_pcu_alloc": {
+   "n": 20,
+   "ok": 20,
+   "acc": 1.0
+  },
+  "td_mem_map": {
+   "n": 20,
+   "ok": 17,
+   "acc": 0.85
+  },
+  "td_tick": {
+   "n": 20,
+   "ok": 0,
+   "acc": 0.0
+  },
+  "td_bridge_call": {
+   "n": 20,
+   "ok": 18,
+   "acc": 0.9
+  },
+  "td_health": {
+   "n": 20,
+   "ok": 12,
+   "acc": 0.6
+  },
+  "td_history": {
+   "n": 20,
+   "ok": 18,
+   "acc": 0.9
+  },
+  "td_crane_link": {
+   "n": 20,
+   "ok": 16,
+   "acc": 0.8
+  }
+ }
+}
