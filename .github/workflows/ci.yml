@@ -17,6 +17,9 @@ jobs:
         with:
           python-version: "3.13"
 
+      - name: Install numpy (compiler chain 2 dependency)
+        run: python -m pip install --quiet numpy
+
       # 1. Hash gate over PROVENANCE.json, py_compile over every module,
       #    README relative links. Exit 0 == all three checks pass.
       - name: Repository self-check
