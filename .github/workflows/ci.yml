@@ -1,12 +1,33 @@
 name: ci
+
 on: [push, pull_request]
+
+permissions:
+  contents: read
+
 jobs:
   verify:
     runs-on: ubuntu-latest
+    env:
+      PYTHONIOENCODING: utf-8
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
+
+      # 1. Hash gate over PROVENANCE.json, py_compile over every module,
+      #    README relative links. Exit 0 == all three checks pass.
       - name: Repository self-check
         run: python verify.py
+
+      # 2. Canonical chain compile gate on two known-good programs.
+      #    Verified locally: "2/2 PASS (0 SKIP)", exit 0, no files written.
+      - name: Compile gate (chain 2)
+        run: python qsl_compiler_v2.py --check coverage_all.qs demo_qsl_v3.qs
+
+      # 3. Guard against compilers that write into the tree: the two steps
+      #    above must leave every tracked file byte-identical.
+      - name: Working tree unchanged
+        run: git diff --exit-code
