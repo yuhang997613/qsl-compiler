@@ -1,5 +1,7 @@
 # QSL → QIS Compiler (Python)
 
+[![CI](https://github.com/yuhang997613/qsl-compiler/actions/workflows/ci.yml/badge.svg)](https://github.com/yuhang997613/qsl-compiler/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A Python toolchain that lowers **QSL**, a wave-domain array language, into
 **QIS** instruction streams for a PCU-style accelerator. It ships four compiler
 chains of different generations and targets, a register/CFG-level optimizer, a
