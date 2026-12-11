@@ -8,7 +8,7 @@ chains of different generations and targets, a register/CFG-level optimizer, a
 regression harness, a byte-level self-check, and a corpus of runnable demo
 programs with their compiled binaries.
 
-> One repository, one subproject. Extracted from the WeaveSummer monorepo
+> One repository, one subproject — part of the [open research portfolio](https://github.com/yuhang997613/research-portfolio). Extracted from the WeaveSummer monorepo
 > (source commit `a68ec4a0ce57ee1e455592095faafa563aa9da41`). 91 files,
 > 549,601 bytes are hash-locked by [PROVENANCE.json](PROVENANCE.json).
 
@@ -88,7 +88,7 @@ pass, demo or binary is in [docs/LAYOUT.md](docs/LAYOUT.md).
 | `verify.py` | 4.1 KB | Repo self-check (hash gate, compile gate, README links). |
 | `qsl_viz_engine/` | 17 files | Engine that turns QSL/QIS2/HLSL into `circuit.spec.txt` + `viewer.html`; committed sample outputs. |
 | `examples/` | 3 files | `run_regression.py` (24 KB harness), `smoke_test_qsl.py`, `run_e2e_v3.py`. Need monorepo siblings. |
-| `test_*.py` (10) | — | Root-level micro-tests. All hardcode `c:\Users\lenovo\...\WeaveSummer`. |
+| `test_*.py` (10) | — | Root-level micro-tests. All hardcode `<workspace>`. |
 | `*.qs` (20) / `*.qis2` (23) / `*.qis` (6) | — | Source corpus and golden binaries (tree totals; 19 `.qs` and 21 `.qis2` sit in the root). |
 
 ## Quick start
@@ -242,7 +242,7 @@ Python 3.13.
    the 21 `*.qis2` files and fails on 12 — including every current chain-2
    output and chain 3's own output.
 5. **The harness is machine-bound.** All 10 root tests hardcode
-   `c:\Users\lenovo\...\WeaveSummer` and read sources from there; `examples/`
+   `<workspace>` and read sources from there; `examples/`
    need `qis_sim_v2`, `weave_summer_os`, `circuits`, `qslc.exe` or RTL files
    that are not bundled.
 6. **Windows console encoding.** Scripts that print `✗`, `░` or `█` abort with

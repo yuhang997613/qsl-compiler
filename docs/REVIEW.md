@@ -185,7 +185,7 @@ trailer word. It therefore decodes 9 of the 21 root `*.qis2` files
 | `shared_mixins.py` | imported by nothing; imports `physical_detail_engine`, absent |
 | `debug_binary.py` | one-off decoder for `demo_qsl_v3.qis2` using the pre-v3.4 family/subclass bit layout; prints a stale decode |
 | `demo_swarm.py` | `from papercrane import *` — package absent |
-| `test_qsl_minimal.py` | hardcodes `c:\Users\lenovo\…\WeaveSummer` and reads `test_branch.qs` from there |
+| `test_qsl_minimal.py` | hardcodes `<workspace>` and reads `test_branch.qs` from there |
 
 ## 3. The test harness
 
@@ -194,7 +194,7 @@ groups:
 
 | Script | Failure |
 |---|---|
-| `test_qsl_parser.py`, `test_qsl_minimal.py`, `test_qsl_pc.py`, `test_qsl_pc2.py`, `test_compile_only.py`, `test_branch_e2e.py`, `test_brh_qsl_e2e.py` | `sys.path.insert(0, r'c:\Users\lenovo\…\WeaveSummer')` — they import the **monorepo** copy of `qsl_compiler_v2` (visible in the traceback path) and parse the monorepo `test_branch.qs`, which raises `SyntaxError: None:29:9: unexpected token ':'`. The repository's own copy is never exercised. |
+| `test_qsl_parser.py`, `test_qsl_minimal.py`, `test_qsl_pc.py`, `test_qsl_pc2.py`, `test_compile_only.py`, `test_branch_e2e.py`, `test_brh_qsl_e2e.py` | `sys.path.insert(0, r'<workspace>')` — they import the **monorepo** copy of `qsl_compiler_v2` (visible in the traceback path) and parse the monorepo `test_branch.qs`, which raises `SyntaxError: None:29:9: unexpected token ':'`. The repository's own copy is never exercised. |
 | `test_brh_e2e.py` | same hardcoded path, then `ModuleNotFoundError: qis_sim_v2` |
 | `test_brh_direct.py`, `test_brh_e2e_simple.py` | same hardcoded path; compile fails, and the failure handler itself dies on `UnicodeEncodeError` when printing `✗` to the cp936 console |
 
